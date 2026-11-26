@@ -126,10 +126,10 @@ timeline
 
 | Projeto | Stack | Descrição |
 |---|---|---|
-| 💰 **[Finance API](https://github.com/gu1Amorim/FINANCE-API)** | ASP.NET Core · EF Core · PostgreSQL | API REST de controle de gastos residenciais com regras de negócio no back-end |
-| 📊 **[Finance Web](https://github.com/gu1Amorim/FINANCE-WEBSITE)** | React · TypeScript · Vite | Dashboard e CRUD do sistema de finanças |
-| 🚚 **[CargaBR](https://github.com/gu1Amorim/CARGAS-BRASIL)** | .NET MAUI · MVVM | App de gestão de frota para caminhoneiros autônomos |
-| 🌐 **[Landing Page Base](https://github.com/gu1Amorim/STANDART-WEBSITE)** | Blazor WASM · MudBlazor | Template de landing page de alta conversão |
+| 💰 **[FINANCE API](https://github.com/gu1Amorim/FINANCE-API)** | ASP.NET Core · EF Core · PostgreSQL | API REST de controle de gastos residenciais com regras de negócio no back-end |
+| 📊 **[FINANCE WEB](https://github.com/gu1Amorim/FINANCE-WEBSITE)** | React · TypeScript · Vite | Dashboard e CRUD do sistema de finanças |
+| 🚚 **[CARGAS BRASIL](https://github.com/gu1Amorim/CARGAS-BRASIL)** | .NET MAUI · MVVM | App de gestão de frota para caminhoneiros autônomos |
+| 🌐 **[STANDART WEBSITE](https://github.com/gu1Amorim/STANDART-WEBSITE)** | Blazor WASM · MudBlazor | Template de landing page de alta conversão |
 | 🤖 **IVI** | Python · Ollama · Qwen | Assistente de voz local que controla o computador e resume notícias |
 
 ---
