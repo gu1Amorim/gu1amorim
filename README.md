@@ -135,14 +135,7 @@ timeline
 ---
 
 ## 📈 GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gu1Amorim&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&locale=pt-br" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gu1Amorim&layout=compact&theme=transparent&hide_border=true&locale=pt-br" />
-
-</div>
-
+<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=gu1Amorim&show_icons=true&theme=transparent&hide_border=true&locale=pt-br" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gu1Amorim&layout=compact&theme=transparent&hide_border=true&locale=pt-br" /> </div>
 ---
 
 ## 🎓 Formação
