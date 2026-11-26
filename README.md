@@ -128,8 +128,8 @@ timeline
 |---|---|---|
 | 💰 **[FINANCE API](https://github.com/gu1Amorim/FINANCE-API)** | ASP.NET Core · EF Core · PostgreSQL | API REST de controle de gastos residenciais com regras de negócio no back-end |
 | 📊 **[FINANCE WEB](https://github.com/gu1Amorim/FINANCE-WEBSITE)** | React · TypeScript · Vite | Dashboard e CRUD do sistema de finanças |
-| 🚚 **[CARGAS BR](https://github.com/gu1Amorim/CARGAS-BRASIL)** | .NET MAUI · MVVM | App de gestão de frota para caminhoneiros autônomos |
-| 🌐 **[WEB PAGE](https://github.com/gu1Amorim/STANDART-WEBSITE)** | Blazor WASM · MudBlazor | Template de landing page de alta conversão |
+| 🚚 **[CARGAS BRASIL](https://github.com/gu1Amorim/CARGAS-BRASIL)** | .NET MAUI · MVVM | App de gestão de frota para caminhoneiros autônomos |
+| 🌐 **[LADING PAGE](https://github.com/gu1Amorim/STANDART-WEBSITE)** | Blazor WASM · MudBlazor | Template de landing page de alta conversão |
 | 🤖 **IVI** | Python · Ollama · Qwen | Assistente de voz local que controla o computador e resume notícias |
 
 ---
