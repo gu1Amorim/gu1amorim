@@ -31,12 +31,15 @@ Desenvolvedor full-stack no ecossistema **.NET**, atuando no ciclo completo do s
 
 ## 🛠️ Stack
 
-<div align="center">
-
 **Linguagens e plataforma**
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,python,html,css&perline=7" />
-
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" />
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" />
@@ -48,18 +51,22 @@ Desenvolvedor full-stack no ecossistema **.NET**, atuando no ciclo completo do s
 
 **Banco de dados e relatórios**
 
-<img src="https://skillicons.dev/icons?i=postgres,sqlite&perline=2" />
-
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/Npgsql-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/Crystal_Reports-1F4E79?style=for-the-badge" />
 
 **Cloud, infra e DevOps**
 
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,git,github&perline=6" />
-
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
 <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
 <img src="https://img.shields.io/badge/IIS-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 
 **IA**
@@ -70,9 +77,10 @@ Desenvolvedor full-stack no ecossistema **.NET**, atuando no ciclo completo do s
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=visualstudio,vscode,windows,linux&perline=4" />
-
-</div>
+<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 
 ---
 
@@ -108,16 +116,20 @@ Desenvolvedor full-stack no ecossistema **.NET**, atuando no ciclo completo do s
 ## 🗺️ Trajetória
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 timeline
-    2022 : Começo como desenvolvedor autônomo (PJ)
-         : Sistema de pedidos para o restaurante da família
-    2023 : Líder de equipe no Ideathon Fórum Sescap-LDR
-    2024 : Técnico em ADS concluído
-         : Início do bacharelado em Ciência da Computação
-    2025 : Desenvolvedor Full-Stack na Caviúna Software
-         : Migração de 25+ telas VB6 para C#
-    2026 : Arquitetura do novo sistema web em Blazor
-         : Migração de 4 servidores Windows Server 2016 → 2025 na AWS EC2
+    section 🌱 Início
+        2022 : Desenvolvedor autônomo (PJ)
+             : Sistema de pedidos para o restaurante da família
+        2023 : Líder de equipe no Ideathon Fórum Sescap-LDR
+    section 🎓 Formação
+        2024 : Técnico em ADS concluído
+             : Início do bacharelado em Ciência da Computação
+    section 💼 Profissional
+        2025 : Dev Full-Stack em empresa de software da região
+             : Migração de 25+ telas VB6 → C#
+        2026 : Arquitetura do novo sistema web em Blazor
+             : Migração de 4 servidores Windows Server 2016 → 2025 na AWS EC2
 ```
 
 ---
@@ -147,7 +159,7 @@ timeline
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gu1Amorim&show_icons=true&theme=transparent&hide_border=true&locale=pt-br" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gu1Amorim&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&locale=pt-br" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gu1Amorim&layout=compact&theme=transparent&hide_border=true&locale=pt-br" />
 
 </div>
