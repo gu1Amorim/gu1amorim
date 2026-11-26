@@ -135,7 +135,7 @@ timeline
 ---
 
 ## 📈 GitHub
-<div align="center">
+<div align="start">
  <!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=gu1Amorim&show_icons=true&theme=transparent&hide_border=true&locale=pt-br" /> -->
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gu1Amorim&layout=compact&theme=transparent&hide_border=true&locale=pt-br" /> 
 </div>
