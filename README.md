@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=512BD4&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full-Stack+.NET;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Blazor+%C2%B7+.NET+MAUI;Moderniza%C3%A7%C3%A3o+de+legado+VB6+%E2%86%92+C%23;Migra%C3%A7%C3%A3o+Windows+Server+2016+%E2%86%92+2025+na+AWS" alt="Typing SVG" />
 </a>
 
-📍 Rolândia/PR · 💻 Programando desde os 16 · 🎓 Ciência da Computação
+📍 Rolândia/PR · 💻 Programando desde os 16 · 🎓 Ciência da Computação & ADS
 
 <a href="https://linkedin.com/in/gu1amorim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:g.amorim.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
